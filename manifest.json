@@ -1,0 +1,17 @@
+{
+  "name": "DeutschUz — Nemis Tili Akademiyasi",
+  "short_name": "DeutschUz",
+  "description": "O'zbek tilida nemis tilini noldan B2 darajagacha o'rganish: alifbo, lug'at, der/die/das artikllar, grammatika, dialoglar, testlar va Goethe imtihoniga tayyorgarlik.",
+  "start_url": "/deutschuz/",
+  "display": "standalone",
+  "background_color": "#FAF8F3",
+  "theme_color": "#1E3A5F",
+  "lang": "uz",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

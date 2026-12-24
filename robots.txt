@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kamolmamatqulov75-source.github.io/deutschuz/sitemap.xml
